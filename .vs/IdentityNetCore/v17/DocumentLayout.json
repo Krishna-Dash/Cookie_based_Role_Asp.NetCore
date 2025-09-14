@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\identity\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\identity\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\identity\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\identity\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\identity\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\identity\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\home\\member.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\home\\member.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\views\\home\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\views\\home\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\service\\smtpoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\service\\smtpoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\service\\smtpemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\service\\smtpemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\service\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\service\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\models\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\models\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\models\\signinviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\models\\signinviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|c:\\users\\krishna das\\source\\repos\\authentication\\cookie_based_role\\identitynetcore\\identitynetcore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{849DAF34-B985-4045-8BA3-9EC415832756}|IdentityNetCore\\IdentityNetCore.csproj|solutionrelative:identitynetcore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Signin.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\Signin.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Identity\\Signin.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\Signin.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Identity\\Signin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T14:19:00.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\Signup.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Identity\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\Signup.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Identity\\Signup.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T08:10:41.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T17:27:04.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T17:27:08.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\appsettings.json",
+              "RelativeDocumentMoniker": "IdentityNetCore\\appsettings.json",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\appsettings.json",
+              "RelativeToolTip": "IdentityNetCore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T05:53:42.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Program.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Program.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Program.cs",
+              "RelativeToolTip": "IdentityNetCore\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowEQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:52:42.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdentityController.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Controllers\\IdentityController.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Controllers\\IdentityController.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Controllers\\IdentityController.cs",
+              "RelativeToolTip": "IdentityNetCore\\Controllers\\IdentityController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:01:03.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Identity\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Identity\\AccessDenied.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Identity\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T16:43:51.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T17:25:54.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Member.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Member.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Home\\Member.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Member.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Home\\Member.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T17:26:17.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T17:25:21.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Admin.cshtml",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Views\\Home\\Admin.cshtml",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Views\\Home\\Admin.cshtml",
+              "RelativeToolTip": "IdentityNetCore\\Views\\Home\\Admin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T16:58:42.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SmtpOptions.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\SmtpOptions.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Service\\SmtpOptions.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\SmtpOptions.cs",
+              "RelativeToolTip": "IdentityNetCore\\Service\\SmtpOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:11:02.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SmtpEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\SmtpEmailSender.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Service\\SmtpEmailSender.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\SmtpEmailSender.cs",
+              "RelativeToolTip": "IdentityNetCore\\Service\\SmtpEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:10:23.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Service\\IEmailSender.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Service\\IEmailSender.cs",
+              "RelativeToolTip": "IdentityNetCore\\Service\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:09:48.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignupViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\SignupViewModel.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Models\\SignupViewModel.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\SignupViewModel.cs",
+              "RelativeToolTip": "IdentityNetCore\\Models\\SignupViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T07:51:15.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SigninViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\SigninViewModel.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Models\\SigninViewModel.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\SigninViewModel.cs",
+              "RelativeToolTip": "IdentityNetCore\\Models\\SigninViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:17:27.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "IdentityNetCore\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:29:23.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "IdentityNetCore\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:48:26.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "IdentityNetCore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "IdentityNetCore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T08:05:38.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "IdentityNetCore\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\KRISHNA DAS\\source\\repos\\Authentication\\Cookie_based_Role\\IdentityNetCore\\IdentityNetCore\\appsettings.Development.json",
+              "RelativeToolTip": "IdentityNetCore\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T05:53:48.499Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
